@@ -1,6 +1,6 @@
 ```bash
 # repo
-git clone git@github.com:darhkvoyd/.dotfiles.git ~/.dotfiles
+git clone git@github.com:deemveem/.dotfiles.git ~/.dotfiles
 cd ~/.dotfiles
 
 # homebrew

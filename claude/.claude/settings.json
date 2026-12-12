@@ -39,6 +39,7 @@
       }
     }
   },
+  "outputStyle": "Concise",
   "effortLevel": "medium",
   "pluginConfigs": {
     "agents-md@builtin": {

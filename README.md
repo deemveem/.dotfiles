@@ -5,6 +5,6 @@
 ## Quick start
 
 ```bash
-git clone git@github.com:darhkvoyd/.dotfiles.git ~/.dotfiles
+git clone git@github.com:deemveem/.dotfiles.git ~/.dotfiles
 cd ~/.dotfiles
 ```
