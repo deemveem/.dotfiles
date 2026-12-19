@@ -23,7 +23,7 @@ Applies to every project except `~/.dotfiles` (commit straight to main there, no
   - **Requirements**: acceptance criteria as a checklist.
   - **Out of scope**: what this item doesn't do.
   - **Notes**: decisions, links. Later decisions go in issue comments, so the issue is the change log.
-- **One issue = one branch = one PR.** The PR does only that issue. Anything else found along the way gets its own new issue; never fold it in.
+- **One issue = one branch.** An issue may ship as several incremental PRs from that same branch to main. Every PR contains only that issue's work. Anything else found along the way gets its own new issue; never fold it in.
 - **Branch name**: `<issue#>-<type>-<short-slug>`, issue number always first, e.g. `19-fix-daily-answer-leak`, `34-feat-play-with-friends`. Types: `feat`, `fix`, `chore`, `docs`, `refactor`, `perf`, `test`.
 - **PR**: title = the issue title; the body starts with `Closes #<issue#>` and then a short what/why/tests. Squash-merge so `main` gets one commit per issue.
 - If the project uses a project board, put the issue on it and move it as work progresses.
