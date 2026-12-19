@@ -12,6 +12,21 @@ I'll ask if I want depth.
 ## Git
 
 When committing, do not add a `Co-Authored-By` or `Claude-Session` trailer to commit messages.
+Never add claude.ai session links or any Claude attribution to commits, PRs, issues or comments.
+
+## Work items: issue → branch → PR
+
+Applies to every project. If a repo already has its own conventions (CONTRIBUTING, a tracker like Jira, existing branch names), follow those instead.
+
+- **Issue first.** Every bug, feature or chore gets an issue in the project's tracker (GitHub Issues by default) before code. It's a minimal PRD, concise:
+  - **Problem / goal**: why, in 1–3 lines.
+  - **Requirements**: acceptance criteria as a checklist.
+  - **Out of scope**: what this item doesn't do.
+  - **Notes**: decisions, links. Later decisions go in issue comments, so the issue is the change log.
+- **One issue = one branch = one PR.** The PR does only that issue. Anything else found along the way gets its own new issue; never fold it in.
+- **Branch name**: `<issue#>-<type>-<short-slug>`, issue number always first, e.g. `19-fix-daily-answer-leak`, `34-feat-play-with-friends`. Types: `feat`, `fix`, `chore`, `docs`, `refactor`, `perf`, `test`.
+- **PR**: title = the issue title; the body starts with `Closes #<issue#>` and then a short what/why/tests. Squash-merge so `main` gets one commit per issue.
+- If the project uses a project board, put the issue on it and move it as work progresses.
 
 ## Editor
 
