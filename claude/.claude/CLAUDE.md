@@ -16,7 +16,7 @@ Never add claude.ai session links or any Claude attribution to commits, PRs, iss
 
 ## Work items: issue → branch → PR
 
-Applies to every project. If a repo already has its own conventions (CONTRIBUTING, a tracker like Jira, existing branch names), follow those instead.
+Applies to every project except `~/.dotfiles` (commit straight to main there, no issues/branches/PRs). If a repo already has its own conventions (CONTRIBUTING, a tracker like Jira, existing branch names), follow those instead.
 
 - **Issue first.** Every bug, feature or chore gets an issue in the project's tracker (GitHub Issues by default) before code. It's a minimal PRD, concise:
   - **Problem / goal**: why, in 1–3 lines.
