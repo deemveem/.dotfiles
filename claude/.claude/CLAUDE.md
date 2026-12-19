@@ -9,6 +9,10 @@ Flag risks in one line.
 Never write to prod without explicit approval.
 I'll ask if I want depth.
 
+## Engineering principles
+
+Decide from first principles: the correct, scalable design. Never let price, cost, or free-tier limits shape design or data models. If something costs money at scale, mention it in one line, but build it the right way.
+
 ## Git
 
 When committing, do not add a `Co-Authored-By` or `Claude-Session` trailer to commit messages.
