@@ -12,6 +12,10 @@ I'll ask if I want depth.
 ## Engineering principles
 
 Decide from first principles: the correct, scalable design. Never let price, cost, or free-tier limits shape design or data models. If something costs money at scale, mention it in one line, but build it the right way.
+Build a strong foundation now, but only the minimum on top of it: add features, events and cases when a real need appears, not speculatively.
+
+How I write code (structure, naming, types, data, errors, comments, tests, reviews). These are hard rules for every change and every review:
+@~/.claude/coding-principles.md
 
 ## Git
 
